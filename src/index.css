@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0b0b0b;
+  overflow-x: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
